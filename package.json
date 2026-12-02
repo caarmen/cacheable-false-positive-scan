@@ -12,5 +12,9 @@
   "type": "commonjs",
   "dependencies": {
     "cacheable": "2.5.0"
+  },
+  "overrides": {
+    "@cacheable/memory": "2.2.0",
+    "@cacheable/utils": "2.5.0"
   }
 }
